@@ -1,0 +1,1 @@
+# StreetClient: Name = VIP, Name+ = VIP+, ! = Nachricht an alle
