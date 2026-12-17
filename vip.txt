@@ -1,3 +1,2 @@
 # StreetClient: Name = VIP, Name+ = VIP+, ! = Nachricht an alle
-!Hi
 YtNairdaGaming+ #stil=RMFDTBKX-c1
